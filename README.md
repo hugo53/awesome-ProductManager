@@ -49,6 +49,7 @@ Awesome Product Manager
 - [Tools for Product Managers](https://www.producthunt.com/e/tools-for-product-managers), listed by [Product Hunt](https://www.producthunt.com/).
 - [Canvanizer](https://canvanizer.com/), a website lets Product Manager create business model canvas and do quick prototype from idea.
 - [Taskade](https://taskade.com/), a collaborative task manager to help teams organize ideas, tasks, and project roadmaps.
+- [WareRushAI](https://warerushai.com), an AI-native commerce operations platform featuring serial-number warranty/RMA tracking, automated credit-note/storno workflows, and end-to-end order lifecycle management.
 
 
 ## Credits
